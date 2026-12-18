@@ -7,6 +7,21 @@ Kumpulan semua skill dari plugin yang terpasang, disatukan dalam satu folder.
 - **Snapshot:** 18 Desember 2026
 - **Indeks lengkap (deskripsi penuh):** `skills-index.csv`
 
+## Prompt untuk Pemasangan Skill
+ 
+Salin prompt di bawah ini ke Claude setelah folder koleksi ini dapat diakses (misalnya diunggah atau diekstrak di sesi Anda).
+ 
+```
+Bantu saya memasang semua skill dari koleksi ini (folder plugins/ dan daftar di skills-index.csv).
+ 
+Langkah yang saya minta:
+1. Baca skills-index.csv untuk mendapatkan daftar lengkap skill beserta plugin asalnya.
+2. Periksa skill yang sudah terpasang di Claude saya (daftar skill aktif dan folder ~/.claude/skills/), lalu cocokkan berdasarkan nama skill.
+3. Lewati (skip) skill yang sudah ada. Jangan menimpa atau menduplikasi skill yang sudah terpasang. Jika nama sama tetapi isinya tampak berbeda, tanyakan dulu kepada saya sebelum mengganti.
+4. Pasang hanya skill yang belum ada, dengan menyalin folder skill (yang berisi SKILL.md beserta berkas pendukungnya) apa adanya.
+5. Setelah selesai, laporkan ringkas: jumlah skill yang dipasang, yang dilewati karena sudah ada, dan yang gagal beserta alasannya. Tampilkan juga daftar nama skill pada tiap kelompok tersebut.
+```
+
 ## Struktur folder
 
 ```
